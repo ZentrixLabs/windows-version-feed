@@ -2829,6 +2829,8 @@
 "CVE-2026-112988","5131077","12437","Windows Server 2025 (Server Core installation)","10.0.26100.33730","5.5","Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely","2026-11-10T08:00:00"
 "CVE-2026-112989","5131080","12436","Windows Server 2025","10.0.26100.33822","7.0","Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely","2026-11-10T08:00:00"
 "CVE-2026-112989","5131080","12437","Windows Server 2025 (Server Core installation)","10.0.26100.33822","7.0","Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely","2026-11-10T08:00:00"
+"CVE-2026-112989","5131077","12436","Windows Server 2025","10.0.26100.33730","7.0","Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely","2026-11-10T08:00:00"
+"CVE-2026-112989","5131077","12437","Windows Server 2025 (Server Core installation)","10.0.26100.33730","7.0","Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely","2026-11-10T08:00:00"
 "CVE-2026-112990","5131291","10816","Windows Server 2016","10.0.14393.9688","4.7","Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Unlikely","2026-11-10T08:00:00"
 "CVE-2026-112990","5131291","10855","Windows Server 2016 (Server Core installation)","10.0.14393.9688","4.7","Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Unlikely","2026-11-10T08:00:00"
 "CVE-2026-112990","5131085","11571","Windows Server 2019","10.0.17763.9487","4.7","Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Unlikely","2026-11-10T08:00:00"

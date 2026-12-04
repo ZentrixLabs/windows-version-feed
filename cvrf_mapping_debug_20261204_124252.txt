@@ -1,0 +1,3 @@
+Script started at 12/04/2026 12:42:52
+Successfully fetched CVRF data for 2026-Dec
+No OS products found in CVRF data

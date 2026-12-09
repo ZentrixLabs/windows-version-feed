@@ -2,64 +2,64 @@
   {
     "os": "Windows 10 Version 21H2",
     "version": "21H2",
-    "build": "19044.7846",
-    "latestKB": "KB5131096",
-    "releaseDate": "2026-11-10"
+    "build": "19044.7940",
+    "latestKB": "KB5134642",
+    "releaseDate": "2026-12-08"
   },
   {
     "os": "Windows 10 Version 22H2",
     "version": "22H2",
-    "build": "19045.7846",
-    "latestKB": "KB5131096",
-    "releaseDate": "2026-11-10"
+    "build": "19045.7940",
+    "latestKB": "KB5134642",
+    "releaseDate": "2026-12-08"
   },
   {
     "os": "Windows 11 Version 23H2",
     "version": "23H2",
     "build": "22631.7711",
     "latestKB": "KB5131087",
-    "releaseDate": "2026-11-10"
+    "releaseDate": "2026-12-08"
   },
   {
     "os": "Windows Server 2012",
     "version": "2012",
     "build": "6.2.9200.26434",
     "latestKB": "KB5126835",
-    "releaseDate": "2026-11-10"
+    "releaseDate": "2026-12-08"
   },
   {
     "os": "Windows Server 2012 (Server Core installation)",
     "version": "2012",
     "build": "6.2.9200.26434",
     "latestKB": "KB5126835",
-    "releaseDate": "2026-11-10"
+    "releaseDate": "2026-12-08"
   },
   {
     "os": "Windows Server 2016",
     "version": "2016",
-    "build": "14393.9688",
-    "latestKB": "KB5131291",
-    "releaseDate": "2026-11-10"
+    "build": "14393.9782",
+    "latestKB": "KB5134786",
+    "releaseDate": "2026-12-08"
   },
   {
     "os": "Windows Server 2019",
     "version": "2019",
-    "build": "17763.9487",
-    "latestKB": "KB5131085",
-    "releaseDate": "2026-11-10"
+    "build": "17763.9623",
+    "latestKB": "KB5134640",
+    "releaseDate": "2026-12-08"
   },
   {
     "os": "Windows Server 2022",
     "version": "2022",
-    "build": "20348.5870",
-    "latestKB": "KB5131090",
-    "releaseDate": "2026-11-10"
+    "build": "20348.6016",
+    "latestKB": "KB5133464",
+    "releaseDate": "2026-12-08"
   },
   {
     "os": "Windows Server 2025",
     "version": "2025",
-    "build": "26100.33822",
-    "latestKB": "KB5131080",
-    "releaseDate": "2026-11-10"
+    "build": "26100.34029",
+    "latestKB": "KB5134635",
+    "releaseDate": "2026-12-08"
   }
 ]

@@ -1,5 +1,58 @@
 [
   {
+    "cve": "CVE-2026-122215",
+    "patches": [
+      {
+        "os": "Windows 10 Version 21H2",
+        "version": "21H2",
+        "kb": "KB5134642",
+        "fixedBuild": "19044.7940",
+        "severity": "8.2",
+        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
+      },
+      {
+        "os": "Windows 10 Version 22H2",
+        "version": "22H2",
+        "kb": "KB5134642",
+        "fixedBuild": "19045.7940",
+        "severity": "8.2",
+        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
+      },
+      {
+        "os": "Windows Server 2016",
+        "version": "2016",
+        "kb": "KB5134786",
+        "fixedBuild": "14393.9782",
+        "severity": "8.2",
+        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
+      },
+      {
+        "os": "Windows Server 2019",
+        "version": "2019",
+        "kb": "KB5134640",
+        "fixedBuild": "17763.9623",
+        "severity": "8.2",
+        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
+      },
+      {
+        "os": "Windows Server 2022",
+        "version": "2022",
+        "kb": "KB5133464",
+        "fixedBuild": "20348.6016",
+        "severity": "8.2",
+        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
+      },
+      {
+        "os": "Windows Server 2025",
+        "version": "2025",
+        "kb": "KB5134635",
+        "fixedBuild": "26100.34029",
+        "severity": "8.2",
+        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
+      }
+    ]
+  },
+  {
     "cve": "CVE-2026-103566",
     "patches": [
       {
@@ -1169,59 +1222,6 @@
         "fixedBuild": "26100.34029",
         "severity": "7.5",
         "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Less Likely"
-      }
-    ]
-  },
-  {
-    "cve": "CVE-2026-122215",
-    "patches": [
-      {
-        "os": "Windows 10 Version 21H2",
-        "version": "21H2",
-        "kb": "KB5134642",
-        "fixedBuild": "19044.7940",
-        "severity": "8.2",
-        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
-      },
-      {
-        "os": "Windows 10 Version 22H2",
-        "version": "22H2",
-        "kb": "KB5134642",
-        "fixedBuild": "19045.7940",
-        "severity": "8.2",
-        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
-      },
-      {
-        "os": "Windows Server 2016",
-        "version": "2016",
-        "kb": "KB5134786",
-        "fixedBuild": "14393.9782",
-        "severity": "8.2",
-        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
-      },
-      {
-        "os": "Windows Server 2019",
-        "version": "2019",
-        "kb": "KB5134640",
-        "fixedBuild": "17763.9623",
-        "severity": "8.2",
-        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
-      },
-      {
-        "os": "Windows Server 2022",
-        "version": "2022",
-        "kb": "KB5133464",
-        "fixedBuild": "20348.6016",
-        "severity": "8.2",
-        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
-      },
-      {
-        "os": "Windows Server 2025",
-        "version": "2025",
-        "kb": "KB5134635",
-        "fixedBuild": "26100.34029",
-        "severity": "8.2",
-        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation More Likely"
       }
     ]
   },

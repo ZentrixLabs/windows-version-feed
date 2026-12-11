@@ -2,16 +2,16 @@
   {
     "os": "Windows 10 Version 21H2",
     "version": "21H2",
-    "build": "19044.7940",
-    "latestKB": "KB5134642",
-    "releaseDate": "2026-12-08"
+    "build": "19044.7943",
+    "latestKB": "KB5143583",
+    "releaseDate": "2026-12-10"
   },
   {
     "os": "Windows 10 Version 22H2",
     "version": "22H2",
-    "build": "19045.7940",
-    "latestKB": "KB5134642",
-    "releaseDate": "2026-12-08"
+    "build": "19045.7943",
+    "latestKB": "KB5143583",
+    "releaseDate": "2026-12-10"
   },
   {
     "os": "Windows 11 Version 23H2",
@@ -37,29 +37,29 @@
   {
     "os": "Windows Server 2016",
     "version": "2016",
-    "build": "14393.9782",
-    "latestKB": "KB5134786",
-    "releaseDate": "2026-12-08"
+    "build": "14393.9784",
+    "latestKB": "KB5143581",
+    "releaseDate": "2026-12-10"
   },
   {
     "os": "Windows Server 2019",
     "version": "2019",
-    "build": "17763.9623",
-    "latestKB": "KB5134640",
-    "releaseDate": "2026-12-08"
+    "build": "17763.9625",
+    "latestKB": "KB5143582",
+    "releaseDate": "2026-12-10"
   },
   {
     "os": "Windows Server 2022",
     "version": "2022",
-    "build": "20348.6016",
-    "latestKB": "KB5133464",
-    "releaseDate": "2026-12-08"
+    "build": "20348.6019",
+    "latestKB": "KB5143584",
+    "releaseDate": "2026-12-10"
   },
   {
     "os": "Windows Server 2025",
     "version": "2025",
-    "build": "26100.34029",
-    "latestKB": "KB5134635",
-    "releaseDate": "2026-12-08"
+    "build": "26100.34034",
+    "latestKB": "KB5143580",
+    "releaseDate": "2026-12-10"
   }
 ]

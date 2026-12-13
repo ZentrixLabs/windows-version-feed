@@ -1,18 +1,5 @@
 [
   {
-    "cve": "CVE-2026-103566",
-    "patches": [
-      {
-        "os": "Windows Server 2025",
-        "version": "2025",
-        "kb": "KB5134635",
-        "fixedBuild": "26100.34029",
-        "severity": "8.2",
-        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Unlikely"
-      }
-    ]
-  },
-  {
     "cve": "CVE-2026-105519",
     "patches": [
       {
@@ -62,6 +49,19 @@
         "fixedBuild": "26100.34034",
         "severity": "8.1",
         "exploitStatus": "Publicly Disclosed:Yes;Exploited:Yes;Latest Software Release:Exploitation Detected"
+      }
+    ]
+  },
+  {
+    "cve": "CVE-2026-103566",
+    "patches": [
+      {
+        "os": "Windows Server 2025",
+        "version": "2025",
+        "kb": "KB5134635",
+        "fixedBuild": "26100.34029",
+        "severity": "8.2",
+        "exploitStatus": "Publicly Disclosed:No;Exploited:No;Latest Software Release:Exploitation Unlikely"
       }
     ]
   },
